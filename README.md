@@ -1,4 +1,3 @@
-
 Predictive Analytics for Global Space Mission Success and Costs (1957–2035)
 
 This project is an end-to-end Machine Learning application built to analyze and predict global space mission outcomes using historical launch data from 1957 onward. The main objective was to develop a professional supervised learning system capable of predicting mission success probability and estimating mission costs.
